@@ -1,21 +1,29 @@
-## Jay Hilwig
+# Jay Hilwig — Projects & experiments
 
-Senior Product Designer focused on complex systems — identity, trust, and AI-assisted workflows.
+I'm a senior product designer and independent builder working across enterprise UX, trust and safety, AI-assisted workflows, and developer tools.
 
-I’ve spent 8+ years at Amazon and across startups designing tools that operate at scale, often in high-risk or high-ambiguity environments. My work sits at the intersection of product, data, and real-world user behavior — where decisions matter and systems need to hold up.
+- **[Project website](https://jayhilwig.github.io/)**
+- **[Professional UX portfolio](https://jhilwig.com/)**
+- **[GitHub profile](https://github.com/jayhilwig)**
 
-Recently, I’ve been building and shipping:
-- [Tabum](https://tabum.org) — an AI-powered news aggregator that compares perspectives across sources
-- A PDF → form conversion tool with structured parsing + AI fallback (Docuformer)
-- An automated job application agent (Applia)
-- Experimental messaging and interface concepts (Dissolvr)
+## Selected projects
 
-I care about clarity, speed, and building things that actually work — not just look good.
+| Project | Description |
+| --- | --- |
+| [Tabum](https://tabum.org/) | AI-assisted news aggregation and comparison across publications. |
+| [VantSide](https://jhilwig.com/) | AI-supported desktop interview practice and reflection. |
+| [Codex Usage](https://github.com/jayhilwig/codexusage) | Native usage and reset information companion for Codex on Windows and macOS. |
+| [Push to Codex](https://github.com/jayhilwig/Push-to-Codex) | Chrome extension and local Windows helper for transferring ChatGPT responses into Codex. |
+| [Hide Chatbot & Chat Bubbles](https://github.com/jayhilwig/hide-chatbot-and-chat-bubbles) | Chrome extension for reducing floating chat widget clutter. |
 
----
+Other experiments include DocuFormer (document automation), Applia (job application assistance), and Dissolvr (messaging and interface concepts).
 
-**Stack (when I build):**
-Next.js · Supabase · Tailwind · Vercel v0 · OpenAI APIs · VS 
+## About this repository
 
-**Background:**
+This is a static GitHub Pages user site. The public homepage is `index.html`, which contains its own CSS and needs no build dependencies, server or JavaScript.
+
+To update the site, edit `index.html` and commit to `main`. GitHub Pages publishes the configured branch; see the repository's [Actions](https://github.com/jayhilwig/jayhilwig.github.io/actions) for deployment status and [Pages settings](https://github.com/jayhilwig/jayhilwig.github.io/settings/pages) for publishing configuration. Update this README when the project directory changes.
+
+## Background
+
 MS HCI, Iowa State University
