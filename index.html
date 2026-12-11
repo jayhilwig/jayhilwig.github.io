@@ -1,20 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jay Hilwig</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent software projects, developer tools and product experiments by Jay Hilwig, senior product designer and builder.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Jay Hilwig — Projects & experiments">
+  <meta property="og:description" content="Independent software, developer tools and applied AI projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jayhilwig.github.io/">
+  <title>Jay Hilwig — Projects &amp; experiments</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fa; --surface: #fff; --ink: #20252b; --muted: #535e69;
+      --line: #d9dfe4; --accent: #135c69; --tag: #e8eff0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #15191d; --surface: #1d2329; --ink: #eef2f5; --muted: #b3bdc6; --line: #39434c; --accent: #89d4d8; --tag: #29393e; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .wrap { width: min(100% - 2.5rem, 960px); margin-inline: auto; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
+    header { border-bottom: 1px solid var(--line); }
+    .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.2rem; }
+    .brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .9rem; }
+    nav a { color: var(--muted); }
+    .intro { padding-block: clamp(2.8rem, 7vw, 5rem) 3rem; max-width: 760px; }
+    .eyebrow { color: var(--accent); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin: 0 0 .8rem; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.1rem); letter-spacing: -.055em; line-height: 1.07; margin-bottom: 1.35rem; font-weight: 740; }
+    .intro p:not(.eyebrow) { color: var(--muted); font-size: 1.1rem; max-width: 64ch; }
+    .links { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin-top: 1.6rem; font-weight: 600; }
+    .primary { background: var(--accent); color: var(--bg); padding: .65rem 1rem; border-radius: 6px; text-decoration: none; }
+    section { margin-bottom: 3rem; }
+    .section-head { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-bottom: 1.15rem; }
+    h2 { font-size: 1.45rem; letter-spacing: -.025em; line-height: 1.3; margin-bottom: .3rem; }
+    .section-head p { margin-bottom: 0; color: var(--muted); }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+    article { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.35rem; display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+    .type { font-size: .75rem; font-weight: 650; color: var(--accent); background: var(--tag); padding: .15rem .5rem; border-radius: 4px; margin-bottom: .8rem; }
+    h3 { font-size: 1.25rem; letter-spacing: -.02em; line-height: 1.35; margin-bottom: .45rem; }
+    article p { color: var(--muted); margin-bottom: 1rem; }
+    article a { margin-top: auto; font-size: .9rem; font-weight: 650; }
+    .experiments { margin: 0; padding: 0; list-style: none; }
+    .experiments li { padding: .85rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+    .experiments strong { color: var(--ink); }
+    .stack { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
+    .stack li { border: 1px solid var(--line); border-radius: 5px; padding: .3rem .65rem; font-size: .85rem; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1.5rem 2rem; font-size: .85rem; }
+    footer p { margin-bottom: .4rem; }
+    @media (max-width: 620px) { .projects { grid-template-columns: 1fr; } .wrap { width: calc(100% - 2rem); } }
+  </style>
 </head>
-<body style="font-family: Arial, sans-serif; max-width: 720px; margin: 48px auto; line-height: 1.5;">
-  <h1>Jay Hilwig</h1>
-  <p>Senior Product Designer focused on complex systems — identity, trust, and AI-assisted workflows.</p>
-
-  <p>Recently, I’ve been building and shipping:</p>
-  <ul>
-    <li><a href="https://tabum.org">Tabum</a> — an AI-powered news aggregator that compares perspectives across sources</li>
-    <li>A PDF → form conversion tool with structured parsing + AI fallback (Docuformer)</li>
-    <li>An automated job application agent (Applia)</li>
-    <li>Experimental messaging and interface concepts (Dissolvr)</li>
-  </ul>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="./">jay hilwig</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="https://jhilwig.com/">Portfolio</a>
+        <a href="https://github.com/jayhilwig">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Product designer &amp; independent builder</p>
+      <h1>I design products.<br>I build them, too.</h1>
+      <p>I'm Jay Hilwig, a senior product designer with a background in enterprise UX, identity, trust and safety, and AI-assisted workflows. I spent more than eight years at Amazon and have worked across startups.</p>
+      <p>This is where I share independent software, developer tools and experiments that take ideas beyond the design file.</p>
+      <div class="links">
+        <a class="primary" href="https://jhilwig.com/">View my UX portfolio</a>
+        <a href="https://github.com/jayhilwig">Browse GitHub repositories &rarr;</a>
+      </div>
+    </div>
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">Selected projects</h2>
+        <p>Products and tools I've designed and built.</p>
+      </div>
+      <div class="projects">
+        <article>
+          <span class="type">Web product</span>
+          <h3>Tabum</h3>
+          <p>AI-assisted news aggregation that compares coverage across publications and highlights the stories receiving the most attention.</p>
+          <a href="https://tabum.org/">Visit Tabum &rarr;</a>
+        </article>
+        <article>
+          <span class="type">Desktop product</span>
+          <h3>VantSide</h3>
+          <p>An AI-supported interview practice tool that helps candidates prepare examples from their own experience and reflect on their answers.</p>
+          <a href="https://jhilwig.com/">See VantSide in my portfolio &rarr;</a>
+        </article>
+        <article>
+          <span class="type">Developer tool · Windows &amp; macOS</span>
+          <h3>Codex Usage</h3>
+          <p>A native companion that displays usage limits and reset information near the Codex title bar without modifying the installed app.</p>
+          <a href="https://github.com/jayhilwig/codexusage">View repository &rarr;</a>
+        </article>
+        <article>
+          <span class="type">Developer tool · Windows</span>
+          <h3>Push to Codex</h3>
+          <p>A Chrome extension and local desktop helper for sending selected ChatGPT responses directly to the Codex composer.</p>
+          <a href="https://github.com/jayhilwig/Push-to-Codex">View repository &rarr;</a>
+        </article>
+        <article>
+          <span class="type">Browser extension</span>
+          <h3>Hide Chatbot &amp; Chat Bubbles</h3>
+          <p>A lightweight Chrome extension that reduces visual clutter by hiding floating support and chatbot widgets, with per-site controls.</p>
+          <a href="https://github.com/jayhilwig/hide-chatbot-and-chat-bubbles">View repository &rarr;</a>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="experiments-heading">
+      <div class="section-head">
+        <h2 id="experiments-heading">Other experiments</h2>
+        <p>Explorations in automation, AI and interaction design.</p>
+      </div>
+      <ul class="experiments">
+        <li><strong>DocuFormer</strong> — AI-assisted PDF parsing and structured document workflows.</li>
+        <li><strong>Applia</strong> — a job application assistant that explores tailored materials and submission transparency.</li>
+        <li><strong>Dissolvr</strong> — experimental messaging and interface concepts.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="tools-heading">
+      <div class="section-head"><h2 id="tools-heading">Tools &amp; technologies</h2></div>
+      <ul class="stack">
+        <li>React / Next.js</li><li>TypeScript</li><li>HTML / CSS</li><li>Supabase / Postgres</li><li>OpenAI &amp; Anthropic APIs</li><li>Cloudflare</li><li>Railway</li><li>Vercel</li><li>GitHub</li><li>Figma</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Jay Hilwig</strong> · MS HCI, Iowa State University</p>
+      <p><a href="https://jhilwig.com/">Portfolio</a> · <a href="https://github.com/jayhilwig">GitHub</a></p>
+    </div>
+  </footer>
 </body>
 </html>
